@@ -4,7 +4,7 @@
 
 <p align="center">I build machine learning prototypes and the backend systems around them.</p>
 
-<p align="center"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;pause=1200&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Offline+memory+that+reconnects%3BField+evidence+you+can+trace%3BFrom+hackathon+idea+to+working+demo" alt="Offline memory that reconnects; field evidence you can trace; from hackathon idea to working demo" width="100%" /></p>
+<p align="center">Computer vision · Local retrieval · Evaluated ML systems</p>
 
 <p align="center">
   <a href="https://kartikarora.vercel.app/"><img src="assets/portfolio-badge.svg" alt="Visit my portfolio" /></a>
@@ -20,30 +20,35 @@ Most of what I've built started as a hackathon project — 3 a.m. commits, pitch
 
 **Currently exploring:** deep learning, computer vision, and LLM applications.
 
-## 🚀 My builds
-
-### [Prometheus](https://github.com/KA-1205/prometheus)
-
-I built a fraud-detection prototype that diagnoses missed fraud and drives bounded retraining on synthetic transactions. **Python · XGBoost · PyTorch · SHAP · FastAPI**
-
-### [Ex-Vero](https://github.com/KA-1205/Ex-Vero)
-
-I built an offline AI memory prototype that lets devices search local knowledge and sync conflicting facts when they reconnect. **Python · FastAPI · Qdrant · Ollama**
+## 🚀 Selected projects
 
 ### [Panchnama](https://github.com/KA-1205/Panchnama)
 
-I built a field-evidence prototype that connects captured media, AI analysis, and reports through a traceable audit trail. **Python · PyTorch · FastAPI · Supabase**  
-[Capture flow animation ↗](https://github.com/KA-1205/Panchnama/blob/main/docs/assets/animations/02-capture-act-workflow.gif)
+A team prototype for collecting field evidence, analysing captured media, and tracing reports back to their source. My documented work includes API/dashboard integration, dashboard flows, and seed-data tooling. **Python · FastAPI · Supabase · TypeScript**
+
+[Capture flow](https://github.com/KA-1205/Panchnama/blob/main/docs/assets/animations/02-capture-act-workflow.gif) · [Contribution evidence](https://github.com/KA-1205/Panchnama/blob/main/docs/CONTRIBUTIONS.md) · [Validation scope](https://github.com/KA-1205/Panchnama/blob/main/docs/BENCHMARKS.md)
+
+### [Ex-Vero](https://github.com/KA-1205/Ex-Vero)
+
+An offline AI memory prototype for searching local knowledge and resolving conflicting facts when devices reconnect. My documented contributions include cited answers and cloud-gateway packaging, with focused tests. **Python · FastAPI · Qdrant · Ollama**
+
+[Architecture](https://github.com/KA-1205/Ex-Vero#architecture) · [Contribution evidence](https://github.com/KA-1205/Ex-Vero/blob/main/docs/CONTRIBUTIONS.md) · [Benchmark scope](https://github.com/KA-1205/Ex-Vero/blob/main/docs/BENCHMARKS.md)
+
+### [Cascade Zero](https://github.com/KA-1205/cascade-zero)
+
+A simulated service-recovery system with deterministic policy checks and bounded AI assistance. The repository includes reproducible experiments, including a holdout where the coordinator underperformed the simpler guardrail baseline. **Python · Next.js · TypeScript**
+
+[Run the project](https://github.com/KA-1205/cascade-zero#setup) · [Holdout results and limitations](https://github.com/KA-1205/cascade-zero/blob/main/experiments/holdout-f1/report.md)
 
 ## 🧩 More projects
 
-- **[SIH 2026 · Sanchar Saṅgaṇaka](https://github.com/KA-1205/SIH-2026)** — threat detection for one-way network traffic.
-- **[Cerberus](https://github.com/KA-1205/Cerberus)** — prototype for vetting AI tools and recording signed review verdicts.
+- **[Prometheus](https://github.com/KA-1205/prometheus)** — collaborative fraud-detection research on synthetic transactions; my fork of [harshil-sri/prometheus](https://github.com/harshil-sri/prometheus). [My contribution evidence](https://github.com/KA-1205/prometheus/blob/main/docs/CONTRIBUTIONS.md).
+- **[SIH 2026 · Sanchar Saṅgaṇaka](https://github.com/KA-1205/SIH-2026)** — a team project for threat detection in one-way network traffic; my fork of [harshil-sri/SIH-2026](https://github.com/harshil-sri/SIH-2026).
 
 <details>
 <summary><strong>Interface experiments and earlier prototypes</strong></summary>
 
-- **[The Second Shift](https://github.com/KA-1205/The-Second-Shift)** — career re-entry coach concept.
+- **[The Second Shift](https://github.com/KA-1205/The-Second-Shift)** — career re-entry coach concept with mocked backend flows.
 - **[PROVCHAIN](https://github.com/KA-1205/GSC)** — publishing provenance prototype.
 
 </details>
